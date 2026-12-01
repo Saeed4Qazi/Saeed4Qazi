@@ -20,12 +20,14 @@
 ```typescript
 const saeed = {
       title: "Cybersecurity Analyst | SOC Analyst",
+    currentRole: "OT Security Intern @ STEALTHCERT (Nov 2026 - Present)",
       focus: ["SOC Analysis", "Detection and Log Analysis", "VAPT", "Application Security"],
   stack: ["Python", "Burp Suite", "Splunk", "Wireshark", "Linux", "PowerShell"],
   launchedProjects: ["ddos-protection-system"],
-      certifications: ["ISO/IEC 27701:2025 Lead Auditor", "COFPS", "CLLMSP", "RIPE NCC Networking"],
+      certifications: ["ISO/IEC 27701:2025 Lead Auditor", "COFPS", "CLLMSP", "RIPE NCC Networking", "and 23 more - 27 certifications in total"],
+    tryHackMe: "Level 9 [MAGE], Top 4%, 75 rooms completed",
       training: ["Microsoft Learn: Introduction to Microsoft Security Solutions (SC-900 path), Nov 2026", "Microsoft Learn: Configure your Microsoft Sentinel environment, Nov 2026", "Microsoft Learn: KQL for Microsoft Sentinel, Nov 2026", "Microsoft Learn: Cloud Security Posture Management, Nov 2026"],
-  status: "2026 CSE Graduate, building in public",
+  status: "OT Security Intern @ STEALTHCERT, 2026 CSE Graduate, building in public",
       openTo: ["SOC Analyst", "Security Analyst (VAPT)", "Junior Pentester", "GRC Analyst"],
 };
 ```
